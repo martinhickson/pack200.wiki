@@ -9,5 +9,5 @@ To build the jar:
 cd bin && jar cf pack200-11.0.2-SNAPSHOT.jar *
 ```
 
-Pack200 is useful for this JDK 17-compatible fork of IcedTea-Web: https://github.com/martinhickson/IcedTea-Web-1/
+Pack200 is useful for this JDK 17-compatible fork of IcedTea-Web: https://github.com/martinhickson/IcedTea-Web-1/tree/1.8
 
